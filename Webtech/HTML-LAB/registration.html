@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration Form</title>
+  <style>
+    :root {
+      --ink: #1d2b36;
+      --muted: #5d6b76;
+      --paper: #f6f8f7;
+      --card: #ffffff;
+      --line: #c9d3d0;
+      --accent: #1f6f5c;
+      --accent-dark: #16513f;
+      --error: #b3261e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 6px solid var(--accent);
+      padding: 32px;
+    }
+    h1 { margin: 0 0 4px; font-size: 1.9rem; }
+    .intro { margin: 0 0 24px; color: var(--muted); }
+    form { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .field { margin-bottom: 20px; }
+    label, legend { display: block; margin-bottom: 6px; font-weight: 600; font-size: .95rem; }
+    fieldset { border: 0; margin: 0 0 20px; padding: 0; }
+    .req::after { content: " *"; color: var(--error); }
+    input[type="text"], input[type="email"], input[type="password"],
+    input[type="date"], select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      font: inherit;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+    }
+    textarea { resize: vertical; }
+    input:focus, select:focus, textarea:focus, button:focus-visible,
+    input[type="submit"]:focus-visible, input[type="reset"]:focus-visible {
+      outline: 3px solid #8fd0bd;
+      outline-offset: 1px;
+      border-color: var(--accent);
+    }
+    input:user-invalid, select:user-invalid, textarea:user-invalid { border-color: var(--error); }
+    .row { display: flex; gap: 8px; }
+    .row input { flex: 1; }
+    .options { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    .options label { display: flex; align-items: center; gap: 6px; margin: 0; font-weight: 400; }
+    .hint { margin: 4px 0 0; font-size: .85rem; color: var(--muted); }
+    .actions { display: flex; gap: 12px; margin-top: 28px; }
+    input[type="submit"], input[type="reset"], button {
+      font: inherit;
+      font-weight: 600;
+      padding: 10px 22px;
+      border-radius: 4px;
+      cursor: pointer;
+      border: 1px solid var(--accent);
+    }
+    input[type="submit"] { background: var(--accent); color: #fff; }
+    input[type="submit"]:hover { background: var(--accent-dark); }
+    input[type="reset"], button { background: #fff; color: var(--accent-dark); }
+    input[type="reset"]:hover, button:hover { background: #e8f2ef; }
+    #status {
+      margin-top: 20px;
+      padding: 12px 14px;
+      background: #e8f2ef;
+      border-left: 4px solid var(--accent);
+    }
+    #status[hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Student Registration</h1>
+    <p class="intro">Fill in your details below. Fields marked with * are required.</p>
+
+    <form id="regForm" action="#" method="post">
+
+      <div class="field">
+        <label for="fullname" class="req">Full name</label>
+        <input type="text" id="fullname" name="fullname"
+               placeholder="e.g. Juan Dela Cruz"
+               required minlength="3" maxlength="60">
+      </div>
+
+      <div class="field">
+        <label for="studentid" class="req">Student ID</label>
+        <input type="text" id="studentid" name="studentid"
+               placeholder="e.g. 2024-00123"
+               required minlength="6" maxlength="12"
+               pattern="[0-9\-]+" title="Use numbers and dashes only">
+      </div>
+
+      <div class="field">
+        <label for="email" class="req">Email</label>
+        <input type="email" id="email" name="email"
+               placeholder="name@school.edu.ph"
+               required maxlength="80">
+      </div>
+
+      <div class="field">
+        <label for="password" class="req">Password</label>
+        <div class="row">
+          <input type="password" id="password" name="password"
+                 placeholder="At least 8 characters"
+                 required minlength="8" maxlength="32">
+          <button type="button" id="togglePw" aria-controls="password">Show</button>
+        </div>
+        <p class="hint">8 to 32 characters.</p>
+      </div>
+
+      <div class="field">
+        <label for="birthday" class="req">Birthday</label>
+        <input type="date" id="birthday" name="birthday" required>
+      </div>
+
+      <fieldset>
+        <legend class="req">Gender</legend>
+        <div class="options">
+          <label><input type="radio" name="gender" value="female" required> Female</label>
+          <label><input type="radio" name="gender" value="male"> Male</label>
+          <label><input type="radio" name="gender" value="nonbinary"> Non-binary</label>
+          <label><input type="radio" name="gender" value="undisclosed"> Prefer not to say</label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="program" class="req">Program</label>
+        <select id="program" name="program" required>
+          <option value="">Select your program</option>
+          <option value="bscs">BS Computer Science</option>
+          <option value="bsit">BS Information Technology</option>
+          <option value="bsis">BS Information Systems</option>
+          <option value="bsemc">BS Entertainment and Multimedia Computing</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Hobbies</legend>
+        <div class="options">
+          <label><input type="checkbox" name="hobbies" value="reading"> Reading</label>
+          <label><input type="checkbox" name="hobbies" value="gaming"> Gaming</label>
+          <label><input type="checkbox" name="hobbies" value="music"> Music</label>
+          <label><input type="checkbox" name="hobbies" value="sports"> Sports</label>
+          <label><input type="checkbox" name="hobbies" value="coding"> Coding</label>
+          <label><input type="checkbox" name="hobbies" value="art"> Art</label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="address" class="req">Address</label>
+        <textarea id="address" name="address" rows="2"
+                  placeholder="House no., street, barangay, city, province"
+                  required minlength="10" maxlength="150"></textarea>
+      </div>
+
+      <div class="field">
+        <label for="comments">Comments</label>
+        <textarea id="comments" name="comments" rows="4"
+                  placeholder="Anything else we should know? (optional)"
+                  maxlength="300"></textarea>
+        <p class="hint">Up to 300 characters.</p>
+      </div>
+
+      <div class="actions">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+      </div>
+
+      <p id="status" role="status" hidden></p>
+    </form>
+  </main>
+
+  <script>
+    const form = document.getElementById('regForm');
+    const status = document.getElementById('status');
+    const pw = document.getElementById('password');
+    const toggle = document.getElementById('togglePw');
+
+    // Birthday cannot be in the future
+    document.getElementById('birthday').max = new Date().toISOString().split('T')[0];
+
+    // Show / hide password
+    toggle.addEventListener('click', () => {
+      const hidden = pw.type === 'password';
+      pw.type = hidden ? 'text' : 'password';
+      toggle.textContent = hidden ? 'Hide' : 'Show';
+    });
+
+    // Runs only when every validation rule passes
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('fullname').value.trim();
+      status.textContent = 'Registration received for ' + name + '.';
+      status.hidden = false;
+    });
+
+    form.addEventListener('reset', () => {
+      status.hidden = true;
+      pw.type = 'password';
+      toggle.textContent = 'Show';
+    });
+  </script>
+</body>
+</html>

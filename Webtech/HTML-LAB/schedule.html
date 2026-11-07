@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lab 6: Weekly Schedule</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 24px;
+            color: #222;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 4px;
+        }
+
+        p.sub {
+            text-align: center;
+            margin-top: 0px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        th, td {
+            border: 1px solid #7b4285;
+            padding: 8px 10px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        th {
+            background-color: hsl(258, 33%, 44%);
+            color: #fff;
+        }
+
+        tr.break td {
+            background-color:aquamarine;
+            color: #777;
+            font-style: italic;
+        }
+
+        tr.break td.day {
+            font-style: normal;
+        }
+
+        td.day {
+            font-weight: bold;
+            background-color: #e6eef2;
+            vertical-align: top;
+        }
+    </style>
+    </html>
+</head>
+
+<body>
+    <h1>Weekly Class sched</h1>
+
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Time</th>
+            <th>Subject</th>
+            <th>Room</th>
+            <th>Instructor</th>
+        </tr>
+
+        <!--Monday Sched-->
+
+        <tr>
+            <td class="day" rowspan="2">Monday</td>
+            <td>7:30-8:50 AM</td>
+            <td>SOC SCI 101N-Ethics</td>
+            <td>S237</td>
+            <td>Florida Dela Cruz</td>
+        </tr>
+
+        <tr>
+            <td>8:50-10:10 AM</td>
+            <td>Science 100-Science, Tech and Society</td>
+            <td>S230</td>
+            <td>Jell Villareal</td>
+        </tr>
+
+        <!--Tuesday Sched-->
+
+        <tr>
+            <td class="day" rowspan="8">Tuesday</td>
+            <td>7:30-8:50 AM</td>
+            <td>CIT5-Accounting Essentials</td>
+            <td>U805</td>
+            <td>Luis William Meing</td>
+        </tr>
+
+        <tr>
+            <td>8:50-10:10AM</td>
+            <td>CIT1-Quantitative Analysis</td>
+            <td>U805</td>
+            <td>Marie Grace Ortiz</td>
+        </tr>
+
+        <tr>
+            <td>10:10-11:30 AM</td>
+            <td>Pathfit 4-Outdoor & Adventure Activities</td>
+            <td>Gym</td>
+            <td>Garrickson Palao-ay</td>
+        </tr>
+
+        <tr>
+            <td>11:30-12:50 PM</td>
+            <td>CIT14-Web Technologies (Lab)</td>
+            <td>M304</td>
+            <td>Leonard Reyes</td>
+        </tr>
+
+        <tr>
+            <td>12:50-2:10 PM</td>
+            <td>CIT14-Web Technologies (Lec)</td>
+            <td>U805</td>
+            <td>Leonard Reyes</td>
+        </tr>
+        
+        <tr class="break">
+            <td>2:10-3:20 PM</td>
+            <td>Break/Free time</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+
+        <tr>
+            <td>3:30-4:50 PM</td>
+            <td>CC5-Information Management</td>
+            <td>G402</td>
+            <td>Anna Rheadora Quitaleg</td>
+        </tr>
+
+        <tr>
+            <td>4:50-6:10 PM</td>
+            <td>CC5-Information Management</td>
+            <td>M305</td>
+            <td>Jessie martirez</td>
+        </tr>
+
+        <!--Wednesday-->
+        <tr>
+            <td class="day" rowspan="2">Wednesday</td>
+            <td>7:30-8:50 AM</td>
+            <td>Soc Sci 101N-Ethics</td>
+            <td>S237</td>
+            <td>Florida Dela Cruz</td>
+        </tr>
+
+        <tr>
+            <td>8:50-10:10 AM</td>
+            <td>Science 100-Science, Technology, Society</td>
+            <td>S230</td>
+            <td>Jell Villareal</td>
+        </tr>
+
+        <!--Thursday-->
+        <tr>
+            <td class="day" rowspan="7">Thursday</td>
+            <td>7:30-8:50 AM</td>
+            <td>CIT5-Accounting Essentials</td>
+            <td>U805</td>
+            <td>Luis William Meing</td>
+        </tr>
+
+        <tr>
+            <td>8:50-10:10 AM</td>
+            <td>CIT1-Quantitative Analysis</td>
+            <td>U805</td>
+            <td>Marie Grace Ortiz</td>
+        </tr>
+
+        <tr>
+            <td>10:10-11:30 AM</td>
+            <td>Pathfit 4- Outdoor and Adventure Activities</td>
+            <td>Gym</td>
+            <td>Garrickson Palao-ay</td>
+        </tr>
+
+        <tr>
+            <td>11:30-12:50 PM</td>
+            <td>CIT14-Web Technologies</td>
+            <td>M304</td>
+            <td>Leonard Reyes</td>
+        </tr>
+
+        <tr>
+            <td>12:50-2:10 PM</td>
+            <td>CIT14-Web Technologies (Lec)</td>
+            <td>U805</td>
+            <td>Leonard Reyes</td>
+        </tr>
+
+        <tr>
+            <td>3:30-4:50 PM</td>
+            <td>CC5-Information Management</td>
+            <td>G402</td>
+            <td>Anna Rheadora Quitaleg</td>
+        </tr>
+
+        <tr>
+            <td>4:50-6:10 PM</td>
+            <td>CC5-Information Management</td>
+            <td>M305</td>
+            <td>Jessie martirez</td>
+        </tr>
+
+        <!--Friday-->
+
+        <tr>
+            <td class="day" rowspan="2">Friday</td>
+            <td>7:30-8:50 AM</td>
+            <td>Soc Sci 101N-Ethics</td>
+            <td>S237</td>
+            <td>Florida Dela Cruz</td>
+        </tr>
+
+        <tr>
+            <td>8:50-10:10 AM</td>
+            <td>Science 100-Science, Technology, Society</td>
+            <td>S230</td>
+            <td>Jell Villareal</td>
+        </tr>
+
+        <!--Saturday-->
+        <tr>
+            <td class="day" rowspan="8">Saturday</td>
+            <td>7:30-8:50 AM</td>
+            <td>CIT5-Accounting Essentials</td>
+            <td>U805</td>
+            <td>Luis William Meing</td>
+        </tr>
+
+        <tr>
+            <td>8:50-10:10 AM</td>
+            <td>CIT1-Quantitative Analysis</td>
+            <td>U805</td>
+            <td>Marie Grace Ortiz</td>
+        </tr>
+
+        <tr class="break">
+            <td>10:10-11:20 AM</td>
+            <td>Break/Free time</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+
+         <tr>
+            <td>11:30-12:50 PM</td>
+            <td>CIT14-Web Technologies</td>
+            <td>M304</td>
+            <td>Leonard Reyes</td>
+        </tr>
+
+        <tr class="break">
+            <td>12:50-4:40 PM</td>
+            <td>Break/Free time</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+
+
+        <tr>
+            <td>4:50-6:10 PM</td>
+            <td>CC5-Information Management</td>
+            <td>M305</td>
+            <td>Jessie martirez</td>
+        </tr>
+    </table>
+</body>
