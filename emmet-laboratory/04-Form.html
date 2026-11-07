@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+  </head>
+  <h2>student registration form</h2>
+  <div>
+    <label for="studentid">Student ID:</label>
+    <input type="text" id="studentid" name="studentid" />
+  </div>
+  <div>
+    <label for="firstname">First Name:</label>
+    <input type="text" id="firstname" name="firstname" />
+  </div>
+  <div>
+    <label for="lastname">Last Name:</label>
+    <input type="text" id="lastname" name="lastname" />
+  </div>
+  <div>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" />
+  </div>
+  <div>
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" />
+  </div>
+  <div>
+    <label for="gender">Gender:</label>
+    <select id="gender" name="gender">
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Other</option>
+    </select>
+  </div>
+  <div>
+    <label for="courses">Courses:</label>
+    <select id="courses" name="courses[]" multiple>
+      <option value="math">Math</option>
+      <option value="science">Science</option>
+      <option value="history">History</option>
+      <option value="art">Art</option>
+    </select>
+  </div>
+  <div>
+    <label for="bio">Bio:</label>
+    <textarea id="bio" name="bio"></textarea>
+  </div>
+  <input type="submit" value="Submit" />
+</html>
