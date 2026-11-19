@@ -1,0 +1,16 @@
+body {
+    background-color:antiquewhite 
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+    font-family: 'Century Gothic';
+}
+
+p {
+    font-size: 16px;
+    font-family: 'Century Gothic';
+    text-align: center; 
+}
+
