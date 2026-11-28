@@ -1,0 +1,303 @@
+    /* ---------- Base ---------- */
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        background-color: #12141f;
+        color: #e6e8f2;
+    }
+
+    /* ---------- Header ---------- */
+    header {
+        background-color: #1c2038;
+        color: #ffffff;
+        padding: 40px 20px;
+        text-align: center;
+        border-bottom: 3px solid #5b7cfa;
+    }
+
+    header h1 {
+        margin: 0 0 10px;
+        font-size: 2.5rem;
+        letter-spacing: 2px;
+    }
+
+    header p {
+        max-width: 600px;
+        margin: 0 auto;
+        color: #b8bfe0;
+    }
+
+    /* ---------- Navigation ---------- */
+    nav {
+        background-color: #0c0e18;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        list-style: none;
+        margin: 0;
+        padding: 10px;
+    }
+
+    nav a {
+        display: block;
+        padding: 8px 18px;
+        color: #e6e8f2;
+        text-decoration: none;
+        border-radius: 6px;
+        transition: background-color 0.2s, color 0.2s;
+    }
+
+    nav a:hover,
+    nav a:focus {
+        background-color: #5b7cfa;
+        color: #ffffff;
+    }
+
+    /* Mobile menu toggle (hidden on desktop) */
+    .nav-toggle,
+    .nav-toggle-label {
+        display: none;
+    }
+
+    /* ---------- Main & Sections ---------- */
+    main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+
+    section {
+        margin: 30px 0;
+        padding: 25px;
+        background-color: #1a1d2e;
+        border-radius: 10px;
+        scroll-margin-top: 60px;
+    }
+
+    section h2 {
+        margin-top: 0;
+        padding-bottom: 8px;
+        color: #8fa6ff;
+        border-bottom: 2px solid #2d3253;
+    }
+
+    /* ---------- About / Profile image ---------- */
+    .about-content {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .profile-img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        object-position: center top;
+        border-radius: 50%;
+        border: 4px solid #5b7cfa;
+        flex-shrink: 0;
+    }
+
+    /* ---------- Skills ---------- */
+    .skills-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .skills-list li {
+        padding: 8px 16px;
+        background-color: #2d3253;
+        border-radius: 20px;
+    }
+
+    /* ---------- Project cards ---------- */
+    .card-container {
+        display: flex;
+        gap: 20px;
+    }
+
+    .card {
+        flex: 1;
+        padding: 15px;
+        border: 1px solid #3a4070;
+        border-radius: 12px;
+        background-color: #12141f;
+    }
+
+    .card h3 {
+        margin-top: 0;
+        color: #ffffff;
+    }
+
+    .card-img {
+        width: 100%;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 10px;
+    }
+
+    /* ---------- Form ---------- */
+    form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    label {
+        margin: 12px 0 5px;
+        font-weight: 600;
+    }
+
+    input,
+    textarea {
+        padding: 10px;
+        font-family: inherit;
+        font-size: 1rem;
+        color: #e6e8f2;
+        background-color: #12141f;
+        border: 1px solid #3a4070;
+        border-radius: 6px;
+    }
+
+    input:focus,
+    textarea:focus {
+        outline: none;
+        border-color: #5b7cfa;
+        box-shadow: 0 0 0 2px rgba(91, 124, 250, 0.3);
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 12px;
+        font-size: 1rem;
+        font-weight: 600;
+        color: #ffffff;
+        background-color: #5b7cfa;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+    }
+
+    button:hover {
+        background-color: #3f5fe0;
+    }
+
+    .btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #5b7cfa;
+    border-radius: 6px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn:hover,
+.btn:focus {
+    background-color: #3f5fe0;
+    transform: translateY(-2px);
+}
+
+/* Optional: outlined version for a less prominent button */
+.btn-outline {
+    background-color: transparent;
+    border: 2px solid #5b7cfa;
+    color: #8fa6ff;
+}
+
+.btn-outline:hover,
+.btn-outline:focus {
+    background-color: #5b7cfa;
+    color: #ffffff;
+}
+
+.section-action {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Keep buttons aligned at the bottom when card text lengths differ */
+.card {
+    display: flex;
+    flex-direction: column;
+}
+
+.card .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+    /* ---------- Footer ---------- */
+    footer {
+        background-color: #1c2038;
+        color: #b8bfe0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    footer p {
+        margin: 0;
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 600px) {
+        .card-container {
+            flex-direction: column;
+        }
+
+        nav ul {
+            flex-direction: column;
+            align-items: stretch;
+            text-align: center;
+        }
+
+        /* Dropdown behavior */
+        .nav-toggle-label {
+            display: block;
+            padding: 14px 20px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        nav ul {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background-color: #0c0e18;
+            border-top: 1px solid #2d3253;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+        }
+
+        .nav-toggle:checked ~ ul {
+            display: flex;
+        }
+
+        .about-content {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+        }
+    }
